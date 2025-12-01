@@ -1,0 +1,40 @@
+.main-contact{
+    background-color: #fdf9d8;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    color: rgb(54, 20, 20);
+}
+.contact-img{
+    flex: 1;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin-left: 40px;
+}
+
+.contact-img img{
+    max-width: 70%; 
+    max-height: auto; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.contact-img img:hover{
+    transform: scale(1.1);
+}
+
+.contact-content {
+    flex: 1;
+    display: flex;
+    max-width: 600px;
+    margin-top: 150px;
+    flex-direction: column;
+   
+}
+
+.contact-info p {
+    font-size: 16px;
+    margin: 5px 0;
+}

@@ -1,0 +1,168 @@
+body{
+    background-color: #fdf9d8;
+}
+.pr{
+    width: 100%;
+    height: 50%;
+    background-color: #fdf9d8;
+    padding-top: 80px;
+    margin-top: 50px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin: auto;
+    
+}
+
+.pr1{
+    width: 40%;
+    box-sizing: border-box;
+}
+
+.pr-img {
+    flex: 2; 
+    display: flex;
+    justify-content: first baseline; 
+    align-items: center; 
+}
+
+.pr-img img {
+   
+    max-width: 60%; 
+    padding: 20px;
+    max-height: 70%; 
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.pr2 {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-right: 15px;
+    border-right: 1px solid #ddd;
+}
+
+.pr2 h2 {
+    font-size: 24px;
+    color: #333;
+}
+
+.pr2 ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 10px; 
+}
+
+.pr2 ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px; 
+    padding: 4px 0;
+    border-bottom: 1px solid #eee; 
+}
+
+.pr2 ul li p {
+    margin: 0;
+    font-size: 12px; 
+    color: #555;
+}
+
+.pr2 h3 {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.pr2 p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+}
+.click{
+    margin: 20px;
+    background-color: #771818;
+    color: white;
+    border: 2px solid white;
+}
+.click:hover{
+    background-color: #c91e1e;
+}
+
+    
+
+
+@media (max-width: 480px) {
+    
+    .pr {
+        flex-direction: column; 
+    }
+
+    .pr1{
+        padding-top: 10px;
+        width: 100%;
+        order: 1;
+       
+    }
+    .pr-img img{
+        padding: auto;
+    }
+    .click{
+        margin: 20px;
+        background-color: #771818;
+        color: white;
+        border: 2px solid white;
+    }
+    .click:hover{
+        background-color: #ac5959;
+    }
+    
+    .pr-img img {
+        max-width: 80%; 
+        max-height: 70%; 
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    .pr2 {
+       
+        display: flex;
+        order: 2;
+        border-right: 1px solid #ddd;
+        padding-left: 7px;
+       
+    }
+    
+    .pr2 h2 {
+        font-size: 24px;
+        color: #333;
+        margin: 10px;
+    }
+    
+    .pr2 ul {
+        margin: 10px;
+        list-style: none; 
+        padding: 0;
+        margin: 0;
+        display: grid; 
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 10px; 
+    }
+    
+    .pr2 ul li {
+        
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 12px; 
+        padding: 5px 0;
+        border-bottom: 1px solid #eee; 
+    }
+     
+
+     
+}
